@@ -23,7 +23,7 @@ Pablo, apóstol de Jesucristo, escribiendo a Tito, el primer obispo de Creta, di
 "`La gracia de Dios que trae salvación se ha manifestado a todos los hombres,
 enseñándonos que, renunciando a la impiedad y a las concupiscencias mundanas,
 vivamos en este presente mundo sobria, justa y piadosamente.`"^
-footnote:[Tito 2:11 RVG]
+footnote:[Tito 2:11-12 RVG]
 A partir de estas palabras tan importantes surgen las siguientes preguntas:
 
 [.discourse-part]
@@ -94,7 +94,7 @@ footnote:[Juan 1:4,5,7,9; 3:19-20; 11:9-10; Hechos 26:18; 2 Corintios 4:6; Efesi
 2 Pedro 1:19, etc.]
 porque manifiesta toda obra de las tinieblas,
 mostrándonos tanto cuándo como en qué hemos hecho mal.
-Esto lo ha hecho en todos las épocas.
+Esto lo ha hecho en todas las épocas.
 
 Dios no se ha dejado a Sí mismo (en ninguna época)
 sin testimonio en los corazones de los hombres,
@@ -137,7 +137,7 @@ ni la gracia crece en ellos.
 Tales como estos "`esconden su talento en la tierra,`"^
 footnote:[Mateo 25:25]
 y con el tiempo (por falta de incremento), les es quitado por completo;^
-footnote:[Mateo 25: 28]
+footnote:[Mateo 25:28]
 y al quedar así sin gracia, llevan una vida malvada e impía en este mundo presente.
 
 [.discourse-part]
@@ -178,7 +178,7 @@ habría muchos más hombres y mujeres sin gracia en el mundo
 si la maldad no estuviera limitada por una ley externa.
 
 Si estuviéramos sin rey, como lo estuvo Israel en otro tiempo;
-o si fuéramos como los habitantes de Lais de quienes se decía,
+o si fuéramos como los habitantes de Lais, de quienes se decía
 que vivían "`sin que nadie en aquella región los humillase en cosa alguna,`"^
 footnote:[Jueces 18:7 RVG]
 hallaríamos que muchos de los que llevan el nombre
@@ -254,8 +254,8 @@ Dondequiera que el corazón de alguno, por su perseverancia en el pecado,
 se haya llenado de injusticia,
 allí el pecado y Satanás tienen tal poder sobre las facultades de su alma,
 que no puede resistir las inclinaciones malignas ni las tentaciones,
-sino que deben ceder a ellas y dejarse llevar,
-aunque sepan que es hacia prácticas malignas.
+sino que debe ceder a ellas y dejarse llevar,
+aunque sepa que es hacia prácticas malignas.
 Pero si el pecado tiene tal dominio sobre hombres impíos,
 ¿por qué la gracia no habría de poder tener tanto dominio sobre los hombres piadosos?
 Ciertamente el buen José halló dicho poder en su alma cuando dijo: "`¿Cómo, pues,
@@ -265,7 +265,7 @@ footnote:[Génesis 39:9]
 Al ser la gracia una inspiración divina,
 gobierna los corazones de todos los hombres verdaderamente buenos.
 Y como el corazón es el principal puesto de mando del alma,
-gobierna cada miembro del cuerpo, sujetándolos como con cabestro y freno.
+gobierna cada miembro del cuerpo, sujetándolo como con cabestro y freno.
 Así, el oído de un hombre lleno de gracia está cerrado
 para no escuchar fábulas ni rumores malignos.
 Su ojo se aparta de mirar la vanidad.
@@ -289,11 +289,11 @@ _Pregunta 5._ ¿De quién hablaba el apóstol cuando dijo:
 [.discourse-part]
 Respuesta: Cristo fue dado como "`luz a las naciones.`"^
 footnote:[Isaías 42:6; 49:6; Isaías 60:3; Lucas 2:32; Hechos 13:47; 26:23]
-Y en la medida que Le obedecían, también llegó a ser su líder,
+Y en la medida en que Le obedecían, también llegó a ser su líder,
 salvándolas de toda impiedad,
 y llegaron a vivir bajo el gobierno de Su Espíritu eterno en sus propios corazones.
 Sólo a éstas reconoce el Señor como Su pueblo,
-y nadie sino ellas pueden llamarlo Señor en verdad.
+y nadie sino ellas puede llamarlo Señor en verdad.
 
 La gracia "`se ha manifestado a todos los hombres.`"^
 footnote:[Tito 2:11]
@@ -345,7 +345,7 @@ Y aunque la aparición de la gracia puede parecer un Salvador demasiado pequeño
 para liberar nuestras almas de la severa esclavitud al pecado y a Satanás,
 y para conducirnos en el camino de la vida y salvación
 hasta que lleguemos al final de nuestra carrera,
-y vivir bajo el gobierno de Cristo; sin embargo,
+para vivir bajo el gobierno de Cristo. Sin embargo,
 no es más pequeña que el libertador de Israel,
 quien fue enviado para sacarlos de la esclavitud
 de Faraón y conducirlos a la Tierra Prometida.
@@ -367,7 +367,7 @@ entonces tendré temor de decir otra mentira.
 O si hallo en mí mismo reprensiones por no cumplir mi palabra, o por hacer algo malo,
 y tengo en cuenta tales reprensiones, entonces tendré temor de repetir mi necedad,
 no sea que las próximas sean más severas.
-Y en la medida que este temor santo permanece en nosotros,
+Y en la medida en que este temor santo permanece en nosotros,
 aprendemos a negar la impiedad, y al negar la impiedad llegamos a aprender la justicia.
 Pero aquellos que hallan en sí mismos reprensiones por el pecado,
 pero no les prestan atención, son como los escolares que cargan con libros,
@@ -434,11 +434,11 @@ pero rara vez se considera una vida justa y piadosa.
 
 Una especie de devoción que consiste en escuchar sermones,
 leer buenos libros y cumplir con los deberes familiares,
-ha sido considerado durante muchos siglos como piedad;
+ha sido considerada durante muchos siglos como piedad;
 y aquellos que practican tales cosas han sido llamados justos.
 Estas cosas no deben ser desalentadas cuando son hechas con sinceridad;
 pero no son la verdadera naturaleza de la justicia y la piedad.
-Esto, y mucho más, podría haberse hallado entre los escribas y los fariseos, sin embargo,
+Esto, y mucho más, podría haberse hallado entre los escribas y los fariseos. Sin embargo,
 Jesús les dijo a Sus discípulos:
 "`Si vuestra justicia no fuere mayor que la de los escribas y fariseos,
 no entraréis en el reino de los cielos.`"^
@@ -460,7 +460,7 @@ pero no pueden quitar la causa que está dentro; y mientras la causa no sea elim
 no puede haber completa cura.
 Ahora bien, así como la gracia tiene una Fuente, la iniquidad tiene una raíz,
 y el hacha que hiere esa raíz está en las manos de Cristo.
-¿Y qué es el hacha, sino "`la ley del Espíritu de vida;`"^
+¿Y qué es el hacha, sino "`la ley del Espíritu de vida,`"^
 footnote:[Romanos 8:2]
 la ley de justicia dentro de nosotros?
 Esto obró una perfecta cura en Pablo.
@@ -558,7 +558,7 @@ examinen su capacidad para andar según esta regla.
 ¿Pueden bendecir a los que los maldicen?
 ¿Pueden hacer el bien a los que los aborrecen?
 ¿Pueden orar por los que los ultrajan?
-¿Se preocupan por lo que han de comer o beber, o lo que han de vestir?
+¿Se preocupan por lo que han de comer o beber, o por lo que han de vestir?
 ¿Pueden hacer a todos los hombres tal como quisieran que ellos les hicieran a ustedes?
 Este es el yugo de Cristo;
 ¿pueden inclinar su corazón y su mente a él? Esta es la carga de Cristo,
@@ -590,7 +590,7 @@ Creemos, y por ello esperamos ser salvos.`"
 [.discourse-part]
 Respuesta: Sé que aquí es donde la mayoría de los hombres han puesto su dependencia,
 y todos asumen que poseen la fe salvadora.
-Pero ¿es la suya la fe la que "`purifica los corazones,`"^
+Pero ¿es la suya la fe que "`purifica los corazones,`"^
 footnote:[Hechos 15:9]
 y hace de sus cuerpos templos aptos para el Espíritu Santo de Dios?
 
@@ -606,7 +606,7 @@ footnote:[2 Corintios 13:5]
 ¿Cómo podemos conocer al único Dios verdadero si no experimentamos Su presencia?
 ¿Cómo podemos conocer a nuestro Salvador si Él no se encuentra dentro de nosotros,
 salvándonos de nuestros enemigos espirituales,
-así como Josué estaba en el campamento de Israel para salvarlos de sus enemigos externos?
+así como Josué estaba en el campamento de los israelitas para salvarlos de sus enemigos externos?
 Y esta es la vida eterna, no oír hablar acerca de un Dios y un Salvador,
 sino conocerlo a Él, sentir Su poder,
 y llegar a ser testigos de Su salvación. Estos son los verdaderos creyentes,
@@ -633,7 +633,7 @@ y por eso podía decir a los demás lo que podía hacer por ellos.
 En el estado de degeneración,
 todos los hombres son ajenos a la gracia y no conocen al Señor.
 La obra del ministerio es abrir el entendimiento de tales personas,
-y volverlos a este Maestro celestial.
+y volverlas a este Maestro celestial.
 Pablo fue enviado "`para que +++[+++los hombres]
 se conviertan de las tinieblas a la luz, y de la potestad de Satanás a Dios,
 para que reciban, por la fe que es en mí,
@@ -643,7 +643,7 @@ footnote:[Hechos 26:17-18]
 Algunos fueron enviados para plantar, otros fueron enviados para regar,^
 footnote:[1 Corintios 3:5-8]
 para que ninguna planta se marchitara antes de llegar a estar arraigada y cimentada.
-Pero encontramos, que incluso en los tiempos antiguos,
+Pero encontramos que incluso en los tiempos antiguos,
 algunos se volvieron de lo que habían alcanzado, porque no se aferraron a su Guía;
 y con éstos, Pablo se vio forzado a sufrir dolores de parto,
 hasta que Cristo fuera formado en ellos.^
@@ -665,7 +665,7 @@ y por tanto no son aptos para dirigir a otros o tenderles una mano.
 Pero los verdaderos ministros son aquellos que, como Pablo,
 han experimentado aquello que testifican,
 han viajado ellos mismos en el camino de la salvación de Dios, y han llegado,
-mediante de las muchas enseñanzas de la gracia,
+mediante las muchas enseñanzas de la gracia,
 a tal fuerza y perfección que pueden "`renunciar a la impiedad y a los deseos mundanos,
 y vivir en este presente mundo sobria, justa y piadosamente.`"^
 footnote:[Tito 2:12]
